@@ -1,0 +1,7 @@
+{
+  "build": 8,
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/quangvietaudit-boop/dong-tien-cap-nhat/main/DongTien-1.0.8.apk",
+  "sha256": "e0fceb60535deb4c9766c155abb026a0dab6c80d91d1192f1793b0eacb812eb3",
+  "notes": "Thêm Kế hoạch riêng cho chuyến đi anh cầm quỹ: ghi tiền góp, ghi chi theo hạng mục và tài khoản nào trả, tự tính mỗi người đóng thêm hay nhận lại bao nhiêu và xuất ra Excel."
+}
